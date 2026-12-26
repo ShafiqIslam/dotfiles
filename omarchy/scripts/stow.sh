@@ -16,6 +16,7 @@ PACKAGES=(
   uwsm
   waybar
   yazi
+  posting
   sdkman
   desktop
 )

@@ -30,6 +30,8 @@ alias gl1='git log -1'
 alias glg='git log --graph --oneline --decorate --all'
 alias gm='git merge'
 alias grh='git reset --hard'
+alias gst='git stash'
+alias gstp='git stash pop'
 
 # Docker aliases. d='docker' comes from omarchy...
 alias dps='docker ps -a'
@@ -104,12 +106,21 @@ alias npp='npm publish --access public'
 alias nun='npm uninstall'
 
 # Spring Boot shortcuts
-alias sbr='./mvnw spring-boot:run'
+alias mvcp='./mvnw clean package'
+alias mvt='./mvnw test'
+alias mvc='./mvnw clean'
+alias mvco='./mvnw compile'
+alias mvcot='./mvnw test-compile'
+alias mvcco='./mvnw clean compile'
+alias mvi='./mvnw install'
 alias sbb='./mvnw clean package'
 alias sbt='./mvnw test'
 alias sbc='./mvnw clean'
-alias sbcr='./mvnw clean && ./mvnw spring-boot:run'
+alias sbco='./mvnw compile'
+alias sbcot='./mvnw test-compile'
+alias sbcco='./mvnw clean compile'
 alias sbi='./mvnw install'
+# run aliases moved to functions 
 
 # Flutter shortcuts
 alias f='fvm flutter'
