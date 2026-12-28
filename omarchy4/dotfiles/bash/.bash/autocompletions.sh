@@ -26,11 +26,13 @@ complete -F __docker_container_completion dd
 complete -F __docker_container_completion dex
 complete -F __docker_container_completion dlog
 
-source <(kubectl completion bash)
-complete -F __start_kubectl k
-complete -F __kube_svc_completion kds
-complete -F __kube_pod_completion kdp
-complete -F __kube_pod_completion kl
-complete -F __kube_pod_completion kex
-complete -F __kube_dep_completion kr
-complete -F __kube_sec_completion kvsec
+if command -v kubectl &> /dev/null; then
+  source <(kubectl completion bash)
+  complete -F __start_kubectl k
+  complete -F __kube_svc_completion kds
+  complete -F __kube_pod_completion kdp
+  complete -F __kube_pod_completion kl
+  complete -F __kube_pod_completion kex
+  complete -F __kube_dep_completion kr
+  complete -F __kube_sec_completion kvsec
+fi
