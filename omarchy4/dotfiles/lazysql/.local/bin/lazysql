@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Runs lazysql with its database passwords loaded from a local file that is
+# not in the dotfiles. config.toml refers to them as ${env:NAME}.
+secrets="$HOME/.config/secrets/lazysql.env"
+if [[ -r $secrets ]]; then
+  set -a
+  source "$secrets"
+  set +a
+fi
+exec /usr/bin/lazysql "$@"

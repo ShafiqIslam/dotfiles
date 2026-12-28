@@ -1,0 +1,37 @@
+-- Personal keybindings. Everything else comes from Omarchy's defaults.
+-- See them all: omarchy menu keybindings --print
+
+-- Apps launcher and Omarchy menu, swapped from Omarchy's defaults
+o.rebind("SUPER + SPACE", "Apps", { ipc = "omarchy.dock.apps" })
+o.rebind("SUPER + ALT + SPACE", "Omarchy menu", { menu = "root" })
+
+-- Browser (SUPER + SHIFT + B still works too)
+o.bind("SUPER + B", "Browser", { omarchy = "browser" })
+
+-- Replaces Universal copy. Copy with CTRL + C, or CTRL + SHIFT + C in terminals
+o.rebind("SUPER + C", "VS Code", { launch = "code" })
+
+-- Replaces ChatGPT, which moves to SUPER + SHIFT + ALT + A
+o.rebind("SUPER + SHIFT + A", "Activity", { tui = "btop", focus = true })
+
+-- Replaces Grok
+o.rebind("SUPER + SHIFT + ALT + A", "ChatGPT", { webapp = "https://chatgpt.com" })
+
+-- Herdr replaces the plain terminal, so its own shortcut isn't needed
+o.rebind("SUPER + RETURN", "Herdr", { omarchy = "terminal-herdr" })
+hl.unbind("SUPER + CTRL + RETURN")
+
+-- No tmux
+hl.unbind("SUPER + ALT + RETURN")
+hl.unbind("SUPER + ALT + K")
+
+-- Music player and Spotify, swapped from Omarchy's defaults
+o.rebind("SUPER + SHIFT + M", "Music TUI", { tui = "cliamp", focus = true })
+o.rebind("SUPER + SHIFT + ALT + M", "Spotify", { omarchy = "spotify" })
+
+-- Terminal apps. Docker (SUPER + SHIFT + D) comes from Omarchy once lazydocker is installed
+o.bind("SUPER + SHIFT + K", "Kubernetes", { tui = "k9s", focus = true })
+-- Replaces Google Maps
+o.rebind("SUPER + SHIFT + S", "Database", { tui = "lazysql", focus = true })
+-- Replaces Google Photos
+o.rebind("SUPER + SHIFT + P", "Posting", { tui = "posting", focus = true })

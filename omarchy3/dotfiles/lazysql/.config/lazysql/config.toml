@@ -8,7 +8,7 @@ MaxQueryHistoryPerConnection = 100
 
 [[database]]
 Name = 'bkash-cca-dev'
-URL = 'mysql://bkash-cca-user:bkash@cca!password@192.168.13.43:6033/bkash_cca_core'
+URL = 'mysql://bkash-cca-user:************@192.168.13.43:6033/bkash_cca_core'
 Provider = 'mysql'
 Username = ''
 Password = ''
@@ -20,7 +20,7 @@ Commands = []
 
 [[database]]
 Name = 'demo-cca-dev'
-URL = 'mysql://bkash-cca-user:bkash@cca!password@192.168.13.43:6033/demo_cca_core'
+URL = 'mysql://bkash-cca-user:************@192.168.13.43:6033/demo_cca_core'
 Provider = 'mysql'
 Username = ''
 Password = ''
@@ -32,7 +32,7 @@ Commands = []
 
 [[database]]
 Name = 'zaytoon-fin-admin-dev'
-URL = 'postgres://zaytoon_fintech_user:zaytoon_fintech_pass@192.168.13.205:5433/zaytoon_fin_admin?sslmode=disable'
+URL = 'postgres://zaytoon_fintech_user:************@192.168.13.205:5433/zaytoon_fin_admin?sslmode=disable'
 Provider = 'postgres'
 Username = ''
 Password = ''
@@ -44,7 +44,7 @@ Commands = []
 
 [[database]]
 Name = 'zaytoon-onboarding-dev'
-URL = 'postgresql://zaytoon_fintech_user:zaytoon_fintech_pass@192.168.13.205:5433/zaytoon_fin_applications?sslmode=disable'
+URL = 'postgresql://zaytoon_fintech_user:************@192.168.13.205:5433/zaytoon_fin_applications?sslmode=disable'
 Provider = 'postgres'
 Username = ''
 Password = ''
@@ -56,7 +56,7 @@ Commands = []
 
 [[database]]
 Name = 'berger-dev'
-URL = 'mysql://berger_user:berger_pass@192.168.13.25:6033/berger_360'
+URL = 'mysql://berger_user:************@192.168.13.25:6033/berger_360'
 Provider = 'mysql'
 Username = ''
 Password = ''
@@ -68,7 +68,7 @@ Commands = []
 
 [[database]]
 Name = 'agenthive-local'
-URL = 'mysql://agenthive_user:agenthive_pass@0.0.0.0:10030/agenthive_db'
+URL = 'mysql://agenthive_user:************@0.0.0.0:10030/agenthive_db'
 Provider = 'mysql'
 Username = ''
 Password = ''
