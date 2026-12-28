@@ -1,0 +1,4 @@
+layout: horizontal
+collection_browser:
+  show_on_startup: false
+pager_json: fx
