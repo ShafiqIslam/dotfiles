@@ -8,7 +8,7 @@ backup=$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)
 
 # Real folders for apps that write their own files next to our config, so
 # those files don't end up in the repo.
-mkdir -p ~/.local/{bin,share/applications} ~/.config/{hypr,git,lazysql,posting,yazi,omarchy/{branding,icons/papercraft}}
+mkdir -p ~/.local/{bin,share/applications} ~/.config/{hypr,git,herdr,owe,lazysql,posting,yazi,omarchy/{branding,icons/papercraft},Code/User}
 mkdir -p -m 700 ~/.ssh
 
 cd "$dotfiles"

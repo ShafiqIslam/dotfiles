@@ -16,3 +16,6 @@ omarchy dock pinned "Activity Monitor" org.omarchy.herdr com.microsoft.VSCode om
 
 # Draw the icons from ~/.config/omarchy/icons
 omarchy-theme-set-icons
+
+# Moving wallpaper. It pauses on battery, see dotfiles/owe
+omarchy theme bg set /usr/share/omarchy/themes/ethereal/backgrounds/loops/1-cosmic.mp4

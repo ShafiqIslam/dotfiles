@@ -1,0 +1,5 @@
+# Moving wallpaper. All options: /usr/share/doc/owe/config.toml.example
+# Apply changes with: owe reload-config
+[pause]
+# Hold the current frame on battery
+battery_mode = "pause"

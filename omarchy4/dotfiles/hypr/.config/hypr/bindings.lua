@@ -41,3 +41,6 @@ o.rebind("SUPER + SHIFT + P", "Posting", { tui = "posting", focus = true })
 -- Files with hidden files. SUPER + SHIFT + F opens it as normal, adding ALT opens the current folder
 -- It has no setting for them, but shows them when opened on a dotfile
 o.bind("SUPER + CTRL + SHIFT + F", "File manager (hidden files)", { launch = "folio ~/.bashrc" })
+
+-- Omawrite is uninstalled
+hl.unbind("SUPER + SHIFT + W")

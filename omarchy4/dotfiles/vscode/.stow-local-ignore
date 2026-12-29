@@ -1,0 +1,4 @@
+^/.*\\.bk
+.*\.(bk|tmp)
+.*\.(bak|backup)\..*
+.*\.stock
