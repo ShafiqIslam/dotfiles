@@ -5,11 +5,13 @@
 o.rebind("SUPER + SPACE", "Apps", { ipc = "omarchy.dock.apps" })
 o.rebind("SUPER + ALT + SPACE", "Omarchy menu", { menu = "root" })
 
--- Browser (SUPER + SHIFT + B still works too)
-o.bind("SUPER + B", "Browser", { omarchy = "browser" })
+-- Browser: go to Chrome if open (SUPER + SHIFT + B opens a new window)
+o.bind("SUPER + B", "Browser", "omarchy-launch-or-focus '^google-chrome$' omarchy-launch-browser")
+o.rebind("SUPER + SHIFT + B", "Browser", "omarchy-launch-or-focus '^google-chrome$' omarchy-launch-browser")
 
 -- Replaces Universal copy. Copy with CTRL + C, or CTRL + SHIFT + C in terminals
-o.rebind("SUPER + C", "VS Code", { launch = "code" })
+o.rebind("SUPER + C", "VS Code", { launch = "code", focus = "^com.microsoft.VSCode$" })
+o.rebind("SUPER + SHIFT + C", "VS Code", { launch = "code", focus = "^com.microsoft.VSCode$" })
 
 -- Replaces ChatGPT, which moves to SUPER + SHIFT + ALT + A
 o.rebind("SUPER + SHIFT + A", "Activity", { tui = "btop", focus = true })
@@ -27,7 +29,7 @@ hl.unbind("SUPER + ALT + K")
 
 -- Music player and Spotify, swapped from Omarchy's defaults
 o.rebind("SUPER + SHIFT + M", "Music TUI", { tui = "cliamp", focus = true })
-o.rebind("SUPER + SHIFT + ALT + M", "Spotify", { omarchy = "spotify" })
+o.rebind("SUPER + SHIFT + ALT + M", "Spotify", { omarchy = "spotify", focus = true })
 
 -- Terminal apps. Docker (SUPER + SHIFT + D) comes from Omarchy once lazydocker is installed
 o.bind("SUPER + SHIFT + K", "Kubernetes", { tui = "k9s", focus = true })
