@@ -1,0 +1,21 @@
+# Dock only: VS Code with a plain code icon. The Apps screen shows vscode.desktop.
+# Named after the window's class, so the dock picks this one for it.
+[Desktop Entry]
+Name=Code
+Comment=Code Editing. Redefined.
+GenericName=Text Editor
+Exec=code %F
+Icon=code-editor
+Type=Application
+StartupNotify=false
+StartupWMClass=com.microsoft.VSCode
+Categories=TextEditor;Development;IDE;
+MimeType=application/x-code-workspace;
+Actions=new-empty-window;
+Keywords=vscode;
+NotShowIn=Hyprland;
+
+[Desktop Action new-empty-window]
+Name=New Empty Window
+Exec=code --new-window %F
+Icon=code-editor

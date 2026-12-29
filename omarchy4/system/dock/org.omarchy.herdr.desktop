@@ -1,0 +1,13 @@
+# Dock only: Herdr with a plain terminal icon. The Apps screen keeps Herdr.desktop.
+# Named after the window's class, so the dock picks this one for it.
+[Desktop Entry]
+Version=1.0
+Name=Terminal
+Comment=Open or reattach to your persistent terminal workspace
+Exec=omarchy-launch-terminal-herdr
+Icon=omarchy-terminal
+Terminal=false
+Type=Application
+Categories=System;
+StartupWMClass=org.omarchy.herdr
+NotShowIn=Hyprland;

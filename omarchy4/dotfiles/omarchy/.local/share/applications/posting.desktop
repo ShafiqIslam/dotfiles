@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Posting
+Comment=Send and test API requests
+Exec=omarchy-launch-tui posting
+Icon=posting
+Terminal=false
+Type=Application
+Categories=Development;
+StartupWMClass=org.omarchy.posting

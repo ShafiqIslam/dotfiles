@@ -1,0 +1,17 @@
+# The Apps screen's VS Code, with its own icon. The dock has a plain one, see system/dock.
+[Desktop Entry]
+Name=Visual Studio Code
+Comment=Code Editing. Redefined.
+GenericName=Text Editor
+Exec=code %F
+Icon=vscode
+Type=Application
+StartupNotify=false
+Categories=TextEditor;Development;IDE;
+Actions=new-empty-window;
+Keywords=vscode;
+
+[Desktop Action new-empty-window]
+Name=New Empty Window
+Exec=code --new-window %F
+Icon=vscode

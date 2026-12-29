@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
-# Installs all apps. Safe to run again.
+# Removes unwanted default apps and installs ours. Safe to run again.
 set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")"
+
+echo "== Remove default apps"
+omarchy pkg drop $(<remove.txt)
 
 echo "== pacman"
 omarchy pkg add $(<pacman.txt)

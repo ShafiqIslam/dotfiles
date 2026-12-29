@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Kubernetes
+Comment=Manage Kubernetes clusters
+Exec=omarchy-launch-tui k9s
+Icon=k9s
+Terminal=false
+Type=Application
+Categories=Development;
+StartupWMClass=org.omarchy.k9s

@@ -22,3 +22,6 @@ o.window("org.omarchy.(omarchy-launch-docker-tui|lazydocker|k9s)", { workspace =
 
 -- 7: Posting
 o.window("org.omarchy.posting", { workspace = "7" })
+
+-- 10: Files. Only the app itself, not open/save dialogs
+o.window("^folio$", { workspace = "10" })

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Database
+Comment=Browse and edit databases
+Exec=omarchy-launch-tui lazysql
+Icon=lazysql
+Terminal=false
+Type=Application
+Categories=Development;
+StartupWMClass=org.omarchy.lazysql
