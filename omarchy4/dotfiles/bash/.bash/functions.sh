@@ -46,3 +46,12 @@ function sbrnt() {
 function sbcrnt() {
   ./mvnw clean spring-boot:run -Dmaven.test.skip=true -Dspring-boot.run.arguments="$*"
 }
+
+# Plain make opens lazymake. With a target or flag, it is the normal make.
+function make() {
+  if (( $# )); then
+    command make "$@"
+  else
+    lazymake
+  fi
+}

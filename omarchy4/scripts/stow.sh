@@ -9,7 +9,25 @@ backup=$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)
 # Real folders for apps that write their own files next to our config, so
 # those files don't end up in the repo.
 mkdir -p ~/.local/{bin,share/applications} ~/.config/{hypr,git,herdr,owe,lazysql,posting,yazi,omarchy/{branding,icons/papercraft},Code/User}
-mkdir -p -m 700 ~/.ssh
+mkdir -p -m 700 ~/.ssh ~/.ssh/config.d
+
+# ~/.ssh/config is a normal file, because lazyssh adds servers to it and this
+# repo is public. It only loads our entries from config.d, which are linked.
+if [[ -L ~/.ssh/config && $(readlink -m ~/.ssh/config) == "$dotfiles"/* ]]; then
+  rm ~/.ssh/config # link from an older version of this setup
+fi
+if ! grep -qs '^Include config.d/' ~/.ssh/config; then
+  echo "Adding the config.d line to ~/.ssh/config"
+  new=$(mktemp ~/.ssh/config.XXXXXX)
+  {
+    echo "# GitHub accounts, kept in the dotfiles repo"
+    echo "Include config.d/*"
+    echo
+    echo "# Servers below are managed by lazyssh"
+    cat ~/.ssh/config 2>/dev/null || true
+  } >"$new"
+  mv "$new" ~/.ssh/config
+fi
 
 cd "$dotfiles"
 for package in */; do

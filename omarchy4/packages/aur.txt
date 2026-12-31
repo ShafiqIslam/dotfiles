@@ -1,2 +1,7 @@
 lazysql
 xleak-bin
+lazymake-bin
+lazyjournal-bin
+qo-bin
+lazyssh-bin
+freeze-bin

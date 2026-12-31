@@ -1,9 +1,7 @@
 alias srcbrc="source ~/.bashrc"
-alias ocat='cat'
 alias cat='bat --paging=never'
 alias hg="history | grep"
 alias cal3="cal -3 -s"
-alias ah="agenthive-tui"
 
 # Git aliases. g='git' comes from omarchy...
 alias gi='git init'
@@ -127,7 +125,7 @@ alias fr='fvm flutter run'
 alias fb='fvm flutter build'
 alias ft='fvm flutter test'
 alias fa='fvm flutter analyze'
-alias fc='fvm flutter clean'
+alias fcl='fvm flutter clean'
 alias fp='fvm flutter pub get'
 alias fpu='fvm flutter pub upgrade'
 alias fpl='fvm flutter pub outdated'
@@ -142,3 +140,9 @@ alias p='python'
 
 # Herdr shortcuts
 alias h='herdr'
+
+# Lazyjournal shortcuts
+alias lj='lazyjournal'
+
+export THEFUCK_EXCLUDE_RULES=fix_file
+eval "$(thefuck --alias)"
